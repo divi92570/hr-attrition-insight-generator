@@ -17,3 +17,6 @@ job_satisfaction (1-4), attrition (Yes/No; Yes = left the company)
 ## Notes
 - Groups with fewer than MIN_GROUP_SIZE (5) employees are marked "low sample" and never named as a top risk.
 - Invalid rows are dropped with a warning showing how many and why.
+
+## app link
+[app link](https://hr-attrition-insight-generator-lwcukdmtvad6nhswaaaibz.streamlit.app/)
